@@ -9,36 +9,29 @@ I also used these pages to draft the network topology, map the R2 sub-interfaces
 
 
 
-1\. Frameworks \& Definitions
-
-!\[Frameworks and Purdue Model](notes-01-frameworks-and-purdue-model.jpg)
+1. Frameworks & Definitions
+![Frameworks and Purdue Model](notes-01-frameworks-and-purdue-model.jpg)
 
 Definitions of ICS vs. OT vs. IT.
 The 6 levels of the Purdue Enterprise Reference Architecture (PERA).
 
+2. Definitions, ESP, and Lab Requirements
+![Definitions and Requirements](notes-02-definitions-and-requirements.jpg)
 
-2\. Definitions, ESP, and Lab Requirements
-
-!\[Definitions and Requirements](notes-02-definitions-and-requirements.jpg)
 How the ESP acts as the logical boundary between IT and OT.
 Definitions of Zones, Conduits, and Enforcement Points.
 
+3. Drafting the Lab Topology & Sub-interfaces
+![Topology Diagram](notes-03-lab-topology-diagram.png)
 
-3\. Drafting the Lab Topology \& Sub-interfaces
-
-!\[Topology Diagram](notes-03-lab-topology-diagram.jpg)
 Drafting the VLAN architecture (VLANs 1, 20, 30, 40, 50).
 Mapping IP addresses and device roles before opening Packet Tracer.
 
+4. The Conduit Matrix & The SVI Design Decision
+![Conduit Matrix and SVI Design](notes-04-conduit-matrix-and-svi-design.jpg)
 
-4\. The Conduit Matrix \& The SVI Design Decision
-
-!\[Conduit Matrix and SVI Design](notes-04-conduit-matrix-and-svi-design.jpg)
 Mapping the authorized communication paths (Source, Destination, Protocol/Port).
 The "Deny + Log" default policy.
 
-
-5\. Tooling Limitations \& Next Steps
-
-!\[Limitations and Next Steps](notes-05-tooling-limitations-and-next-steps.jpg)
-
+5. Tooling Limitations & Phase 2 Next Steps
+![Limitations and Next Steps](notes-05-tooling-limitations-and-next-steps.jpg)
