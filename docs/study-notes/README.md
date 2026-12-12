@@ -22,7 +22,7 @@ How the ESP acts as the logical boundary between IT and OT.
 Definitions of Zones, Conduits, and Enforcement Points.
 
 3. Drafting the Lab Topology & Sub-interfaces
-![Topology Diagram](notes-03-lab-topology-diagram.png)
+![Topology Diagram](notes-03-lab-topology-diagram.jpg)
 
 Drafting the VLAN architecture (VLANs 1, 20, 30, 40, 50).
 Mapping IP addresses and device roles before opening Packet Tracer.
